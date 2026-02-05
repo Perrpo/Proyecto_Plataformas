@@ -1,4 +1,21 @@
 {
+<<<<<<< HEAD
+  "name": "repo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n web,api -c \"blue,green\" \"npm -w @repo/web run dev\" \"npm -w @repo/backend run dev\"",
+    "build": "npm -w @repo/web run build && npm -w @repo/backend run build",
+    "type-check": "npm -w @repo/web run type-check",
+    "lint": "npm -w @repo/web run lint && npm -w @repo/backend run lint",
+    "start": "npm -w @repo/backend run start"
+=======
   "name": "plataformasandres",
   "version": "0.0.0",
   "private": true,
@@ -35,5 +52,6 @@
     "vite": "^7.0.6",
     "vite-plugin-vue-devtools": "^8.0.0",
     "vue-tsc": "^3.0.4"
+>>>>>>> 9e85581c41eb0594215053e95c34b6bb5982f86f
   }
 }
